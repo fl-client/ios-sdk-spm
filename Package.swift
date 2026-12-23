@@ -56,98 +56,98 @@ let package = Package(
         // Targets can depend on other targets in this package and products from dependencies.
         .binaryTarget(
             name: "FLFoundation",
-            url: "https://firstlight.jfrog.io/artifactory/qp-player-sdk-swift/Release/FLFoundation/FLFoundation-7.0.385.xcframework.zip",
-            checksum: "7fd7bfc67bf07390cb0c888f9180c335ad94a34633863afee665e7980b759430"
+            url: "https://firstlight.jfrog.io/artifactory/qp-player-sdk-swift/Release/FLFoundation/FLFoundation-7.0.386.xcframework.zip",
+            checksum: "89bbe69d3c1a0d8869e0d5c33e926efec1baab12075bf4142396688d0d12a7cf"
         ),
         .binaryTarget(
             name: "FLPlatformCore",
-            url: "https://firstlight.jfrog.io/artifactory/qp-player-sdk-swift/Release/FLPlatformCore/FLPlatformCore-7.0.385.xcframework.zip",
-            checksum: "229fe4e99396ed5266bc7ddd6375940e53993eeb86bf2983abc077121822db78"
+            url: "https://firstlight.jfrog.io/artifactory/qp-player-sdk-swift/Release/FLPlatformCore/FLPlatformCore-7.0.386.xcframework.zip",
+            checksum: "b21cfe7b56f8631475d69c2dc9f79331de23f2adca26db7680202d123d44ecf5"
         ),
         .binaryTarget(
             name: "FLPlayerInterface",
-            url: "https://firstlight.jfrog.io/artifactory/qp-player-sdk-swift/Release/FLPlayerInterface/FLPlayerInterface-7.0.385.xcframework.zip",
-            checksum: "1c16390aad644607aea2ddfe3b6d5749b22324416124b7de6648afa71e5ce6a6"
+            url: "https://firstlight.jfrog.io/artifactory/qp-player-sdk-swift/Release/FLPlayerInterface/FLPlayerInterface-7.0.386.xcframework.zip",
+            checksum: "6d86494ed9c39692d444cfde68b2d2e2e49c3b33f609e542d47d5afb7bdddd98"
         ),
         .binaryTarget(
             name: "FLPlayer",
-            url: "https://firstlight.jfrog.io/artifactory/qp-player-sdk-swift/Release/FLPlayer/FLPlayer-7.0.385.xcframework.zip",
-            checksum: "0cb49550eec570fc835c9d16add11c2103d4b69c4e2f06a26bead17ed993aa76"
+            url: "https://firstlight.jfrog.io/artifactory/qp-player-sdk-swift/Release/FLPlayer/FLPlayer-7.0.386.xcframework.zip",
+            checksum: "e1b03db026c4843aa2029fa137638f43a24c9c5441cfa577200476af9eb6e6f5"
         ),
         .binaryTarget(
             name: "FLContentAuthorizer",
-            url: "https://firstlight.jfrog.io/artifactory/qp-player-sdk-swift/Release/FLContentAuthorizer/FLContentAuthorizer-7.0.385.xcframework.zip",
-            checksum: "757808d9c85bcb4db30f0cd16afb956beccc24349d12a3544218a7a115d187ad"
+            url: "https://firstlight.jfrog.io/artifactory/qp-player-sdk-swift/Release/FLContentAuthorizer/FLContentAuthorizer-7.0.386.xcframework.zip",
+            checksum: "9f3c2d8cd6d9e79a0c3cdf37a8519c7ba1a5fb82368bac96f88e17ff6d534166"
         ),
         .binaryTarget(
             name: "FLPlatformPlayer",
-            url: "https://firstlight.jfrog.io/artifactory/qp-player-sdk-swift/Release/FLPlatformPlayer/FLPlatformPlayer-7.0.385.xcframework.zip",
-            checksum: "c3afa2203d4b9ae7fc61812edb3ce9391938f5b7851dc310678a81c251fe9a10"
+            url: "https://firstlight.jfrog.io/artifactory/qp-player-sdk-swift/Release/FLPlatformPlayer/FLPlatformPlayer-7.0.386.xcframework.zip",
+            checksum: "e04f7732c345b42d40efdd6b04137dc8b5d3ab3af67fd5f25d5a9765ef684c44"
         ),
         .binaryTarget(
             name: "FLChromecast",
-            url: "https://firstlight.jfrog.io/artifactory/qp-player-sdk-swift/Release/FLChromecast/FLChromecast-7.0.385.xcframework.zip",
-            checksum: "04ad8fdf0a33aa43ff1563dd5e4041dac0fd63824df7c18d52f02fb3e5b533d3"
+            url: "https://firstlight.jfrog.io/artifactory/qp-player-sdk-swift/Release/FLChromecast/FLChromecast-7.0.386.xcframework.zip",
+            checksum: "2a8528efd810a62375d234e5c5e86cacbc9e1fffc60ffc564025df89bd4fd89e"
         ),
         .binaryTarget(
             name: "FLAdvertisingGoogleIMA",
-            url: "https://firstlight.jfrog.io/artifactory/qp-player-sdk-swift/Release/FLAdvertisingGoogleIMA/FLAdvertisingGoogleIMA-7.0.385.xcframework.zip",
-            checksum: "99e76e18f6f660c1ab3fbeba90816a2d4b4f9fdafb669e8a70742ac3811fe6b9"
+            url: "https://firstlight.jfrog.io/artifactory/qp-player-sdk-swift/Release/FLAdvertisingGoogleIMA/FLAdvertisingGoogleIMA-7.0.386.xcframework.zip",
+            checksum: "3cd24aa2dc31631301b67b5c288d21c25ecff78d84ab3d98ea74f462f0a2509d"
         ),
         .binaryTarget(
             name: "FLBookmarks",
-            url: "https://firstlight.jfrog.io/artifactory/qp-player-sdk-swift/Release/FLBookmarks/FLBookmarks-7.0.385.xcframework.zip",
-            checksum: "dbff1d220f1cb95dfa44db3ddb3cf38ff17b5ba763db8112b4b9a1bbf1b87d37"
+            url: "https://firstlight.jfrog.io/artifactory/qp-player-sdk-swift/Release/FLBookmarks/FLBookmarks-7.0.386.xcframework.zip",
+            checksum: "2d7f560817db7fdaaab48d659f2766a882c84776812fdeb6e44a7a23bac49ed3"
         ),
         .binaryTarget(
             name: "FLHeartbeat",
-            url: "https://firstlight.jfrog.io/artifactory/qp-player-sdk-swift/Release/FLHeartbeat/FLHeartbeat-7.0.385.xcframework.zip",
-            checksum: "063f629a9104703c2f73f6f197c5e3eda989c63ba2126714d50abe43f027c4de"
+            url: "https://firstlight.jfrog.io/artifactory/qp-player-sdk-swift/Release/FLHeartbeat/FLHeartbeat-7.0.386.xcframework.zip",
+            checksum: "78f4c116629bc4116eeb9fb1741a6fbe6c2792c1f3b6734120b846d7d2fdf580"
         ),
         .binaryTarget(
             name: "FLStreamConcurrency",
-            url: "https://firstlight.jfrog.io/artifactory/qp-player-sdk-swift/Release/FLStreamConcurrency/FLStreamConcurrency-7.0.385.xcframework.zip",
-            checksum: "38352a84621fc47a888426b3bfe7fff1a574c90c4d525c628636b9449ff4e2ca"
+            url: "https://firstlight.jfrog.io/artifactory/qp-player-sdk-swift/Release/FLStreamConcurrency/FLStreamConcurrency-7.0.386.xcframework.zip",
+            checksum: "c8b029ae8db98677b801ac1e8d3e7fa269bafb142d46b4ba1582bf557b8bb076"
         ),
         .binaryTarget(
             name: "FLFavorites",
-            url: "https://firstlight.jfrog.io/artifactory/qp-player-sdk-swift/Release/FLFavorites/FLFavorites-7.0.385.xcframework.zip",
-            checksum: "202d20959455e48e0e7ff9d00942c6448cf9efbb3fc6cc83abacc3f8099ba794"
+            url: "https://firstlight.jfrog.io/artifactory/qp-player-sdk-swift/Release/FLFavorites/FLFavorites-7.0.386.xcframework.zip",
+            checksum: "f97b4bf776c389ac418dfe12e7a6c054ba51be1608fc3678be93a455b5aa582b"
         ),
         .binaryTarget(
             name: "FLAdvertisingGooglePAL",
-            url: "https://firstlight.jfrog.io/artifactory/qp-player-sdk-swift/Release/FLAdvertisingGooglePAL/FLAdvertisingGooglePAL-7.0.385.xcframework.zip",
-            checksum: "4ebe185db972bf0cc1c98ae8f4c213030b52aed59c8d7428e9aeea241356f605"
+            url: "https://firstlight.jfrog.io/artifactory/qp-player-sdk-swift/Release/FLAdvertisingGooglePAL/FLAdvertisingGooglePAL-7.0.386.xcframework.zip",
+            checksum: "012f2d18ab8a34fc1e363a6968e3a3a815fa35bb663f918da834f1af9f6da78c"
         ),
         .binaryTarget(
             name: "FLAnalytics",
-            url: "https://firstlight.jfrog.io/artifactory/qp-player-sdk-swift/Release/FLAnalytics/FLAnalytics-7.0.385.xcframework.zip",
-            checksum: "1cdedab04ac253f39fe5613643636c0f3d4898e4df98832c37f4903f18d52b04"
+            url: "https://firstlight.jfrog.io/artifactory/qp-player-sdk-swift/Release/FLAnalytics/FLAnalytics-7.0.386.xcframework.zip",
+            checksum: "afa1aefcaf32b0f163b869fc6e94e9faa3ad2bc9ea691597295c1a7fc40dde2b"
         ),
         .binaryTarget(
             name: "FLTriton",
-            url: "https://firstlight.jfrog.io/artifactory/qp-player-sdk-swift/Release/FLTriton/FLTriton-7.0.385.xcframework.zip",
-            checksum: "fb94181b7ce71bed0f50ae463f9913e2f3e4f8ed50d8f4a1b3b7818c1f258a32"
+            url: "https://firstlight.jfrog.io/artifactory/qp-player-sdk-swift/Release/FLTriton/FLTriton-7.0.386.xcframework.zip",
+            checksum: "13a17bcf0ead3ae530469d16928cfd59cf536e63927ef6b31ffb13328ba2cf03"
         ),
         .binaryTarget(
             name: "FLAdvertisingBrightcove",
-            url: "https://firstlight.jfrog.io/artifactory/qp-player-sdk-swift/Release/FLAdvertisingBrightcove/FLAdvertisingBrightcove-7.0.385.xcframework.zip",
-            checksum: "44d3ee5dcd1d0f4c0fb993837fc067187dea02832430215ea1ec2de54e26002a"
+            url: "https://firstlight.jfrog.io/artifactory/qp-player-sdk-swift/Release/FLAdvertisingBrightcove/FLAdvertisingBrightcove-7.0.386.xcframework.zip",
+            checksum: "948c7106536ef1c32a039afd0fa5f27e08405f1932e162d45df896a3d550c446"
         ),
         .binaryTarget(
             name: "FLShorts",
-            url: "https://firstlight.jfrog.io/artifactory/qp-player-sdk-swift/Release/FLShorts/FLShorts-7.0.385.xcframework.zip",
-            checksum: "19440f0d646d459a179fc7df6dc686b54618f457d29a8a9326dabdcd261fc47c"
+            url: "https://firstlight.jfrog.io/artifactory/qp-player-sdk-swift/Release/FLShorts/FLShorts-7.0.386.xcframework.zip",
+            checksum: "bdda6f34b33c120ca7227c1437278ee2ec776d7083e6553ed7fbaae55aff114b"
         ),
         .binaryTarget(
             name: "FLAdvertisingMediatailor",
-            url: "https://firstlight.jfrog.io/artifactory/qp-player-sdk-swift/Release/FLAdvertisingMediatailor/FLAdvertisingMediatailor-7.0.385.xcframework.zip",
-            checksum: "6fe17e24d2a06c2d2388087f4672425d3979a1f96082e77448e5b53a6eeed955"
+            url: "https://firstlight.jfrog.io/artifactory/qp-player-sdk-swift/Release/FLAdvertisingMediatailor/FLAdvertisingMediatailor-7.0.386.xcframework.zip",
+            checksum: "b3eb7a701c5caa4faa34e30156fe1cdb5e5f6596831bde2c01e42c77d0dbed83"
         ),
         .binaryTarget(
             name: "FLAdvertisingBroadpeak",
-            url: "https://firstlight.jfrog.io/artifactory/qp-player-sdk-swift/Release/FLAdvertisingBroadpeak/FLAdvertisingBroadpeak-7.0.385.xcframework.zip",
-            checksum: "3b9db982dd2318d9135ff614f183a7082f68249d0bfa6fd47886dfea7aaff3e6"
+            url: "https://firstlight.jfrog.io/artifactory/qp-player-sdk-swift/Release/FLAdvertisingBroadpeak/FLAdvertisingBroadpeak-7.0.386.xcframework.zip",
+            checksum: "9476c89eebb81e5885a6bd39a3c59cb1d9c0871ff25966a32e04aec0745aec1e"
         ),
     ]
 )
